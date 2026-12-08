@@ -1,0 +1,112 @@
+{
+ "_ui": {
+  "en": {"guides": "Guides", "home": "Single line font generator (all uses)"},
+  "fr": {"guides": "Guides", "home": "Générateur de police simple trait (tous usages)"},
+  "de": {"guides": "Anleitungen", "home": "Einlinige Schrift Generator (alle Zwecke)"},
+  "nl": {"guides": "Handleidingen", "home": "Enkellijns lettertype generator"},
+  "it": {"guides": "Guide", "home": "Generatore di font a linea singola"},
+  "es": {"guides": "Guías", "home": "Generador de fuentes de una sola línea"}
+ },
+ "cricut_pen": {
+  "en": {
+   "slug": "single-line-font-cricut-pen",
+   "title": "Single line fonts for Cricut pen – free writing fonts as SVG, no Cricut Access",
+   "desc": "Free single line fonts for your Cricut pen: type a name or a message, download an SVG that Design Space draws once, not as hollow outlines. 11 writing fonts, batch names, no Cricut Access.",
+   "h1": "Single line fonts for a Cricut pen",
+   "lead": "With an ordinary font, a Cricut pen traces the outline of every letter, so you get hollow, doubled writing. These 11 fonts have a single line per stroke: the pen writes each letter once, like handwriting. Type your text, download the SVG and set it to Draw in Design Space. Free, no Cricut Access needed.",
+   "how_h": "How to write with single line fonts on a Cricut",
+   "steps": [
+    "Type your text above. For place cards or gift tags, choose “one file per line” to get one SVG per name.",
+    "Pick a font and the capital height in millimetres (8 to 12 mm suits a fine pen on a card).",
+    "Download the SVG. In Design Space: Upload › Upload image › choose the file › Add to canvas.",
+    "Select the image, set Operation to Pen (Draw) and choose your pen colour, then Make it. If the layer shows as Basic Cut, it was not switched to Draw."
+   ]
+  },
+  "fr": {
+   "slug": "police-ecriture-cricut-stylo",
+   "title": "Police d’écriture pour stylo Cricut – polices simple trait gratuites en SVG",
+   "desc": "Polices d’écriture gratuites pour stylo Cricut : tapez un prénom ou un message, téléchargez un SVG que Design Space écrit en un seul trait, pas en contour. 11 polices, accents, prénoms en lot.",
+   "h1": "Police d’écriture pour stylo Cricut",
+   "lead": "Avec une police normale, le stylo Cricut dessine le contour de chaque lettre : l’écriture sort creuse, en double. Ces 11 polices n’ont qu’un trait par lettre : le stylo écrit chaque lettre une fois, comme à la main. Tapez votre texte, téléchargez le SVG et mettez-le en Dessiner dans Design Space. Gratuit, sans Cricut Access, accents compris.",
+   "how_h": "Écrire avec le stylo Cricut en police simple trait",
+   "steps": [
+    "Tapez votre texte ci-dessus. Pour des marque-places ou étiquettes, choisissez « un fichier par ligne » : un SVG par prénom.",
+    "Choisissez une police et la hauteur des majuscules en millimètres (8 à 12 mm pour un stylo fin sur une carte).",
+    "Téléchargez le SVG. Dans Design Space : Importer › Importer une image › le fichier › Ajouter au canevas.",
+    "Sélectionnez l’image, mettez l’opération sur Stylo (Dessiner), choisissez la couleur du stylo, puis Créer. Si le calque reste en Coupe de base, il n’a pas été mis en Dessiner."
+   ]
+  },
+  "de": {
+   "slug": "cricut-schreibschrift-stift",
+   "title": "Cricut Schreibschrift für Stift – einlinige Schriften kostenlos als SVG",
+   "desc": "Kostenlose Schreibschriften für den Cricut-Stift: Namen oder Text eingeben, SVG laden, Design Space schreibt jeden Buchstaben einmal statt als Umriss. 11 Schriften, Umlaute, Namenslisten.",
+   "h1": "Cricut Schreibschrift für den Stift",
+   "lead": "Mit einer normalen Schrift fährt der Cricut-Stift den Umriss jedes Buchstabens nach: die Schrift wird hohl und doppelt. Diese 11 Schriften haben nur eine Linie pro Strich: der Stift schreibt jeden Buchstaben einmal, wie von Hand. Text eingeben, SVG herunterladen und in Design Space auf Zeichnen stellen. Kostenlos, ohne Cricut Access, mit Umlauten und ß.",
+   "how_h": "So schreibt der Cricut mit einliniger Schrift",
+   "steps": [
+    "Text oben eingeben. Für Platzkarten oder Geschenkanhänger „eine Datei pro Zeile“ wählen: ein SVG pro Name.",
+    "Schrift und Versalhöhe in Millimetern wählen (8 bis 12 mm für einen feinen Stift auf einer Karte).",
+    "SVG herunterladen. In Design Space: Hochladen › Bild hochladen › Datei wählen › Zur Arbeitsfläche hinzufügen.",
+    "Bild auswählen, Vorgang auf Stift (Zeichnen) stellen, Stiftfarbe wählen, dann Erstellen. Steht die Ebene noch auf Einfacher Schnitt, wurde sie nicht auf Zeichnen gestellt."
+   ]
+  },
+  "it": {
+   "slug": "font-scrittura-cricut-penna",
+   "title": "Font scrittura Cricut per penna – font a linea singola gratis in SVG",
+   "desc": "Font di scrittura gratis per la penna Cricut: scrivi un nome o un messaggio, scarica un SVG che Design Space scrive con un solo tratto, non come contorno. 11 font, accenti, elenchi di nomi.",
+   "h1": "Font di scrittura per penna Cricut",
+   "lead": "Con un font normale la penna Cricut ripassa il contorno di ogni lettera: la scritta esce vuota e doppia. Questi 11 font hanno una sola linea per tratto: la penna scrive ogni lettera una volta, come a mano. Scrivi il testo, scarica l’SVG e impostalo su Disegna in Design Space. Gratis, senza Cricut Access.",
+   "how_h": "Come scrivere con la penna Cricut e un font a linea singola",
+   "steps": [
+    "Scrivi il testo qui sopra. Per segnaposto o etichette regalo scegli “un file per riga”: un SVG per nome.",
+    "Scegli un font e l’altezza delle maiuscole in millimetri (da 8 a 12 mm per una penna fine su un biglietto).",
+    "Scarica l’SVG. In Design Space: Carica › Carica immagine › scegli il file › Aggiungi all’area di disegno.",
+    "Seleziona l’immagine, imposta l’operazione su Penna (Disegna), scegli il colore, poi Crea. Se il livello resta su Taglio base, non è stato messo su Disegna."
+   ]
+  },
+  "es": {
+   "slug": "fuentes-para-escribir-con-cricut",
+   "title": "Fuentes para escribir con bolígrafo Cricut – una sola línea, gratis en SVG",
+   "desc": "Fuentes gratis para escribir con el bolígrafo Cricut: escribe un nombre o un mensaje y descarga un SVG que Design Space dibuja de un solo trazo, no como contorno. 11 fuentes, acentos, listas de nombres.",
+   "h1": "Fuentes para escribir con el bolígrafo Cricut",
+   "lead": "Con una fuente normal, el bolígrafo Cricut repasa el contorno de cada letra: la escritura sale hueca y doble. Estas 11 fuentes tienen una sola línea por trazo: el bolígrafo escribe cada letra una vez, como a mano. Escribe tu texto, descarga el SVG y ponlo en Dibujar en Design Space. Gratis, sin Cricut Access, con ñ y acentos.",
+   "how_h": "Cómo escribir con el bolígrafo Cricut y una fuente de una sola línea",
+   "steps": [
+    "Escribe tu texto arriba. Para tarjetas de mesa o etiquetas, elige “un archivo por línea”: un SVG por nombre.",
+    "Elige una fuente y la altura de las mayúsculas en milímetros (de 8 a 12 mm para un bolígrafo fino en una tarjeta).",
+    "Descarga el SVG. En Design Space: Cargar › Cargar imagen › elige el archivo › Añadir al lienzo.",
+    "Selecciona la imagen, pon la operación en Bolígrafo (Dibujar), elige el color y pulsa Crear. Si la capa sigue en Corte básico, no se cambió a Dibujar."
+   ]
+  }
+ },
+ "laser": {
+  "en": {
+   "slug": "single-line-font-laser-engraving",
+   "title": "Single line font for laser engraving – free stroke text as SVG/DXF for LightBurn, xTool",
+   "desc": "Free single line (stroke) fonts for laser engraving and CNC: type text, download SVG or DXF in millimetres for LightBurn, xTool Creative Space or your CAM, and engrave it as a line, not an outline.",
+   "h1": "Single line font for laser engraving",
+   "lead": "Engrave text in Line mode and an ordinary font gets traced around its outline: double edges, twice the time. A single line font has one stroke per line of the letter, so the laser or the V-bit follows each stroke once: crisp, thin lettering, fast. Type your text and download SVG or DXF at real size. Free, in your browser.",
+   "how_h": "How to engrave single line text",
+   "steps": [
+    "Type your text and pick a font. Choose the capital height in millimetres: it is the real size in the file.",
+    "Download SVG (LightBurn, xTool Creative Space, Inkscape) or DXF (most CAM and CNC programs, LaserGRBL via conversion).",
+    "Import the file and set its layer to Line (LightBurn) or Score/engrave-line (xTool), not Fill: the strokes are open paths, so Fill would do nothing.",
+    "Touching letters are joined into one path where possible, so there are fewer jumps between strokes. Run a frame first to check the position."
+   ]
+  },
+  "de": {
+   "slug": "einlinige-gravur-schriftarten",
+   "title": "Einlinige Gravur Schriftarten – kostenlos als SVG/DXF für Laser, LightBurn, CNC",
+   "desc": "Kostenlose einlinige Schriftarten zum Gravieren mit Laser oder CNC: Text eingeben, SVG oder DXF in Millimetern laden und als Linie gravieren, nicht als Umriss. Für LightBurn, xTool, CAM.",
+   "h1": "Einlinige Schriftarten für die Gravur",
+   "lead": "Wird Text im Linienmodus graviert, fährt der Laser bei einer normalen Schrift den Umriss ab: doppelte Kanten, doppelte Zeit. Eine einlinige Schrift hat eine Linie pro Strich, der Laser oder der V-Fräser fährt jeden Strich einmal: feine, saubere Schrift, schnell. Text eingeben, SVG oder DXF in Originalgröße laden. Kostenlos, im Browser.",
+   "how_h": "So gravieren Sie einlinigen Text",
+   "steps": [
+    "Text eingeben und Schrift wählen. Die Versalhöhe in Millimetern ist die echte Größe in der Datei.",
+    "SVG (LightBurn, xTool Creative Space, Inkscape) oder DXF (die meisten CAM- und CNC-Programme) herunterladen.",
+    "Datei importieren und die Ebene auf Linie (LightBurn) bzw. Ritzen/Linie gravieren (xTool) stellen, nicht Füllen: die Striche sind offene Pfade.",
+    "Sich berührende Buchstaben werden zu einem Pfad verbunden, das spart Leerfahrten. Vorher mit Rahmen die Position prüfen."
+   ]
+  }
+ }
+}

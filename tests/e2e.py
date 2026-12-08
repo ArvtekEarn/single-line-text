@@ -1,5 +1,5 @@
 """Browser test: serve dist/, open the French page, type names, switch font, download SVG, DXF and both ZIPs and
-check them (ezdxf audit for DXF, XML parse for SVG). Usage: python3 build.py && python3 tests/e2e.py"""
+check them (ezdxf audit for DXF, XML parse for SVG). Usage: python3 build.py && python3 tests/e2e.py   (or E2E_URL=https://arvtekearn.github.io/single-line-text/ python3 tests/e2e.py)"""
 import os, threading, http.server, functools, zipfile, xml.etree.ElementTree as ET
 import ezdxf
 from playwright.sync_api import sync_playwright
@@ -10,6 +10,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=root))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 port = srv.server_address[1]
+BASE = os.environ.get('E2E_URL') or f'http://127.0.0.1:{port}/'  # E2E_URL=<live url ending with /> tests the live site
 NS = '{http://www.w3.org/2000/svg}'
 errors = []
 
@@ -34,7 +35,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(accept_downloads=True)
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.on('console', lambda m: m.type == 'error' and errors.append(m.text))
-    pg.goto(f'http://127.0.0.1:{port}/fr/')
+    pg.goto(f'{BASE}fr/')
     assert pg.locator('html').get_attribute('lang') == 'fr' and 'simple trait' in pg.title()
     pg.wait_for_selector('#gallery button >> nth=10')
     assert pg.locator('#gallery button').count() == 11
@@ -73,10 +74,10 @@ with sync_playwright() as p:
     for n in z.namelist():
         open(tmp, 'wb').write(z.read(n)); check_dxf(tmp)
     # every language page renders
-    for l in ('', 'de/', 'nl/', 'it/', 'es/'):
-        pg.goto(f'http://127.0.0.1:{port}/{l}'); pg.wait_for_selector('#preview svg path')
+    for l in ('', 'de/', 'nl/', 'it/', 'es/', 'single-line-font-cricut-pen/', 'fr/police-ecriture-cricut-stylo/', 'de/einlinige-gravur-schriftarten/', 'es/fuentes-para-escribir-con-cricut/'):
+        pg.goto(f'{BASE}{l}'); pg.wait_for_selector('#preview svg path')
         assert pg.locator('h1').inner_text() and pg.locator('#licenses li').count() == 11
-    pg.set_viewport_size({'width': 390, 'height': 844}); pg.goto(f'http://127.0.0.1:{port}/fr/')
+    pg.set_viewport_size({'width': 390, 'height': 844}); pg.goto(f'{BASE}fr/')
     pg.wait_for_selector('#preview svg path')
     os.makedirs(os.path.join(here, '..', 'docs'), exist_ok=True)
     pg.screenshot(path=os.path.join(here, '..', 'docs', 'screenshot-mobile-fr.png'), full_page=True)

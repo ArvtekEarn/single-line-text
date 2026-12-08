@@ -5,3 +5,4 @@ cd "$(dirname "$0")/.."
 node --test tests/
 python3 build.py >/dev/null
 python3 tests/e2e.py
+python3 tests/seo_check.py
