@@ -1,0 +1,68 @@
+[
+ {
+  "id": "relief",
+  "name": "Relief SingleLine",
+  "style": "sans",
+  "license": "SIL OFL 1.1, Relief SingleLine Project Authors"
+ },
+ {
+  "id": "allure",
+  "name": "EMS Allure",
+  "style": "script",
+  "license": "SIL OFL, after Allura by Rob Leuschke (TypeSETit)"
+ },
+ {
+  "id": "hscript",
+  "name": "Hershey Script",
+  "style": "script",
+  "license": "Hershey fonts use notice (A. V. Hershey, NBS)"
+ },
+ {
+  "id": "felix",
+  "name": "EMS Felix",
+  "style": "script",
+  "license": "SIL OFL (Evil Mad Scientist)"
+ },
+ {
+  "id": "elfin",
+  "name": "EMS Elfin",
+  "style": "hand",
+  "license": "SIL OFL (Evil Mad Scientist)"
+ },
+ {
+  "id": "readability",
+  "name": "EMS Readability",
+  "style": "sans",
+  "license": "SIL OFL (Evil Mad Scientist)"
+ },
+ {
+  "id": "hsans",
+  "name": "Hershey Sans",
+  "style": "sans",
+  "license": "Hershey fonts use notice (A. V. Hershey, NBS)"
+ },
+ {
+  "id": "tech",
+  "name": "EMS Tech",
+  "style": "sans",
+  "license": "SIL OFL (Evil Mad Scientist)"
+ },
+ {
+  "id": "osmotron",
+  "name": "EMS Osmotron",
+  "style": "display",
+  "license": "SIL OFL (Evil Mad Scientist)"
+ },
+ {
+  "id": "hserif",
+  "name": "Hershey Serif",
+  "style": "serif",
+  "license": "Hershey fonts use notice (A. V. Hershey, NBS)"
+ },
+ {
+  "id": "gothic",
+  "name": "Hershey Gothic",
+  "style": "display",
+  "license": "Hershey fonts use notice (A. V. Hershey, NBS)"
+ }
+]

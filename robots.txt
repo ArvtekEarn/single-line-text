@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arvtekearn.github.io/single-line-text/sitemap.xml
