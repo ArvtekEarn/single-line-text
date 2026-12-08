@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<link rel="canonical" href="{{base_url}}{{path}}">
+{{hreflang}}
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{base_url}}{{path}}">
+<meta property="og:type" content="website">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#2a6f97; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#6ab0de; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 900px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  textarea { width: 100%; min-height: 96px; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); }
+  .row { display:flex; flex-wrap: wrap; gap: 10px 18px; margin: 10px 0; align-items: end; }
+  .row label { display:flex; flex-direction: column; font-size: .85rem; color: var(--mute); }
+  .row input, .row select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); }
+  .row input[type=number] { width: 6.5em; }
+  #gallery { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 8px 0; }
+  #gallery button { background:#fff; border: 1px solid var(--line); border-radius: 10px; padding: 6px; cursor: pointer; text-align: left; }
+  #gallery button[aria-pressed=true] { border: 2px solid var(--acc); }
+  #gallery svg { width: 100%; height: 34px; display:block; }
+  #gallery span { font-size: .75rem; color: #555; }
+  #preview { background:#fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px; min-height: 120px; overflow:auto; }
+  #preview svg { max-width: 100%; height: auto; max-height: 420px; display:block; margin: 0 auto; }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px 4px 4px 0; font: inherit; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  footer li { margin: 2px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <strong>Single-line text → SVG · DXF</strong>
+    <nav>{{nav}}</nav>
+  </header>
+  <h1>{{h1}}</h1>
+  <p class="lead">{{lead}}</p>
+
+  <label for="text" class="small">{{l_text}}</label>
+  <textarea id="text" spellcheck="false">{{sample}}</textarea>
+
+  <p class="small" id="fontlabel">{{l_font}}</p>
+  <div id="gallery" role="group" aria-labelledby="fontlabel"></div>
+
+  <div class="row">
+    <label>{{l_height}}<input id="height" type="number" min="1" max="500" step="0.5" value="10"></label>
+    <label>{{l_spacing}}<input id="spacing" type="number" min="-5" max="50" step="0.1" value="0"></label>
+    <label>{{l_linegap}}<input id="linegap" type="number" min="0.8" max="5" step="0.1" value="1.6"></label>
+    <label>{{l_align}}<select id="align"><option value="left">{{align_left}}</option><option value="center" selected>{{align_center}}</option><option value="right">{{align_right}}</option></select></label>
+    <label>{{l_mode}}<select id="mode"><option value="one">{{mode_one}}</option><option value="batch">{{mode_batch}}</option></select></label>
+  </div>
+  <p class="small" id="batchhint" hidden>{{batch_hint}}</p>
+
+  <div id="preview" aria-live="polite"></div>
+  <p class="small"><span id="size"></span> <span id="missing" class="warn"></span></p>
+  <div id="dl">
+    <button id="svg" class="btn">{{dl_svg}}</button>
+    <button id="dxf" class="btn alt">{{dl_dxf}}</button>
+  </div>
+
+  <h2>{{how_h}}</h2>
+  <ol><li>{{how_1}}</li><li>{{how_2}}</li><li>{{how_3}}</li></ol>
+  <h2>{{faq_h}}</h2>
+  <details><summary>{{q1}}</summary><p>{{a1}}</p></details>
+  <details><summary>{{q2}}</summary><p>{{a2}}</p></details>
+  <details><summary>{{q3}}</summary><p>{{a3}}</p></details>
+  <details><summary>{{q4}}</summary><p>{{a4}}</p></details>
+  <details><summary>{{q5}}</summary><p>{{a5}}</p></details>
+  <details><summary>{{q6}}</summary><p>{{a6}}</p></details>
+  <details><summary>{{q7}}</summary><p>{{a7}}</p></details>
+  <footer>
+    <p><a href="https://arvtekearn.github.io/studio3-convert/{{path}}">{{also}}</a></p>
+    <p>{{fonts_h}}</p><ul id="licenses"></ul>
+    <p>{{foot}} <a href="{{repo_url}}">{{src}}</a></p>
+  </footer>
+</main>
+<script>window.T = {{strings}};</script>
+<script type="module" src="{{root}}app.js"></script>
+<script type="application/ld+json">{{ldjson}}</script>
+</body>
+</html>

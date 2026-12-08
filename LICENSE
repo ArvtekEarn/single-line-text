@@ -1,0 +1,23 @@
+MIT License
+
+Copyright (c) 2026 ArvtekEarn
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Font files in fonts-src/ and web/fonts/ are NOT under this licence: Relief SingleLine and the EMS fonts are under the
+SIL Open Font License (OFL-Relief-SingleLine.txt, and the metadata of each EMS file); the Hershey fonts are under the
+Hershey use notice kept in each Hershey file: "The Hershey Fonts were originally created by Dr. A. V. Hershey while
+working at the U. S. National Bureau of Standards. The format of the Font data in this distribution was originally
+created by James Hurt, Cognition, Inc." SVG font conversions by Windell H. Oskay (Evil Mad Scientist), packaged by
+techninja/hersheytextjs (MIT, fonts-src/LICENSE-hersheytextjs.txt).
